@@ -1,0 +1,1077 @@
+[
+  {
+    "sessionId": "SES-mxe0hzkj-ujok",
+    "student": {
+      "studentId": "S2026-191",
+      "grade": "高二",
+      "mathLevel": "中等",
+      "groupId": "ai_assisted",
+      "preTestScore": 82,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-12-08T01:19:52.915Z"
+    },
+    "taskId": "gaokao-2020-new1-q17",
+    "taskVersion": "2020-N1-17-v1",
+    "status": "completed",
+    "currentStage": 5,
+    "stage1Completed": true,
+    "startedAt": "2026-12-08T01:19:52.915Z",
+    "completedAt": "2026-12-08T01:19:55.429Z",
+    "phaseDurationsSec": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "backtrackCount": 0,
+    "editCount": 13,
+    "work": {
+      "stage1Understanding": "在三个待选条件中选一个补全题干，判断三角形是否存在，存在则求c",
+      "stage1KnownConditions": "sinA = √3 sinB, C = π/6",
+      "stage1Goal": "判断是否存在并求c",
+      "stage1InitialPlan": "先利用正弦定理化角为边，再结合余弦定理求关系",
+      "stage2SelectedConditions": [
+        "cond_1"
+      ],
+      "stage2StrategyRationale": "正弦定理得 a=√3 b，余弦定理得 c=b，选条件① ac=√3 可解得 b=c=1",
+      "stage3ReasoningProcess": "由 sinA=√3 sinB 得 a=√3 b；由余弦定理得 c^2=3b^2+b^2-3b^2=b^2，故 c=b，代入 ac=√3 得 c=1",
+      "stage4VerificationChecks": [
+        "已检查由 $\\sin A=\\sqrt{3}\\sin B$ 与 $C=\\frac{\\pi}{6}$ 导出的三边比例或内角值"
+      ],
+      "stage4ReflectionNotes": "已验证 a=√3, b=1, c=1 满足两边之和大于第三边",
+      "stage5FinalAnswer": "选择条件① ac=√3，三角形存在且 c=1。",
+      "stage5RevisionSummary": "结合验证排除了矛盾条件",
+      "stage5DidModifyThinking": "yes"
+    },
+    "versions": [
+      {
+        "version": 1,
+        "snapshotId": "VER-mxe0hzu5-0jzd",
+        "stageId": 1,
+        "trigger": "stage1_initial_submit",
+        "timestamp": "2026-12-08T01:19:53.261Z",
+        "selectedConditions": [],
+        "summaryText": "初始思路：先利用正弦定理化角为边，再结合余弦定理求关系",
+        "fullState": {
+          "stage1Understanding": "",
+          "stage1KnownConditions": "",
+          "stage1Goal": "",
+          "stage1InitialPlan": "先利用正弦定理化角为边，再结合余弦定理求关系",
+          "stage2SelectedConditions": [],
+          "stage2StrategyRationale": "",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 2,
+        "snapshotId": "VER-mxe0i1id-7wob",
+        "stageId": 5,
+        "trigger": "final_submission",
+        "timestamp": "2026-12-08T01:19:55.429Z",
+        "selectedConditions": [
+          "cond_1"
+        ],
+        "summaryText": "最终提交：选择条件① ac=√3，三角形存在且 c=1。",
+        "fullState": {
+          "stage1Understanding": "",
+          "stage1KnownConditions": "",
+          "stage1Goal": "",
+          "stage1InitialPlan": "先利用正弦定理化角为边，再结合余弦定理求关系",
+          "stage2SelectedConditions": [
+            "cond_1"
+          ],
+          "stage2StrategyRationale": "正弦定理得 a=√3 b，余弦定理得 c=b，选条件① ac=√3 可解得 b=c=1",
+          "stage3ReasoningProcess": "由 sinA=√3 sinB 得 a=√3 b；由余弦定理得 c^2=3b^2+b^2-3b^2=b^2，故 c=b，代入 ac=√3 得 c=1",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "已验证 a=√3, b=1, c=1 满足两边之和大于第三边",
+          "stage5FinalAnswer": "选择条件① ac=√3，三角形存在且 c=1。",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      }
+    ],
+    "interactions": [],
+    "events": [
+      {
+        "eventId": "EV-mxe0hzkj-8neu",
+        "timestamp": "2026-12-08T01:19:52.915Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2020新高考 I 卷17题（AI辅助组）"
+      },
+      {
+        "eventId": "EV-mxe0hzu5-sqv5",
+        "timestamp": "2026-12-08T01:19:53.261Z",
+        "stageId": 1,
+        "eventType": "save_snapshot",
+        "eventValue": "保存阶段一独立初始思路 (v1)"
+      },
+      {
+        "eventId": "EV-mxe0hzu5-9oit",
+        "timestamp": "2026-12-08T01:19:53.261Z",
+        "stageId": 2,
+        "eventType": "stage_enter",
+        "eventValue": "进入阶段二：问题分析与策略选择"
+      },
+      {
+        "eventId": "EV-mxe0i0q6-hrqb",
+        "timestamp": "2026-12-08T01:19:54.414Z",
+        "stageId": 2,
+        "eventType": "select_condition",
+        "eventValue": "cond_1"
+      },
+      {
+        "eventId": "EV-mxe0i0td-vf4d",
+        "timestamp": "2026-12-08T01:19:54.529Z",
+        "stageId": 3,
+        "eventType": "stage_enter",
+        "eventValue": "从阶段 2 进入阶段 3"
+      },
+      {
+        "eventId": "EV-mxe0i0wn-714f",
+        "timestamp": "2026-12-08T01:19:54.647Z",
+        "stageId": 4,
+        "eventType": "stage_enter",
+        "eventValue": "从阶段 3 进入阶段 4"
+      },
+      {
+        "eventId": "EV-mxe0i0z1-dtw8",
+        "timestamp": "2026-12-08T01:19:54.733Z",
+        "stageId": 4,
+        "eventType": "toggle_verification_check",
+        "eventValue": "勾选：已检查由 $\\sin A=\\sqrt{3}\\si"
+      },
+      {
+        "eventId": "EV-mxe0i129-nnmf",
+        "timestamp": "2026-12-08T01:19:54.849Z",
+        "stageId": 5,
+        "eventType": "stage_enter",
+        "eventValue": "从阶段 4 进入阶段 5"
+      },
+      {
+        "eventId": "EV-mxe0i1id-mpmr",
+        "timestamp": "2026-12-08T01:19:55.429Z",
+        "stageId": 5,
+        "eventType": "submit_final",
+        "eventValue": "关闭AI并提交最终解答 (v2)"
+      },
+      {
+        "eventId": "EV-mxe0i1id-npb4",
+        "timestamp": "2026-12-08T01:19:55.429Z",
+        "stageId": 5,
+        "eventType": "submit_questionnaire",
+        "eventValue": "提交题后5级量表问卷"
+      }
+    ],
+    "questionnaire": {
+      "aiHelpfulness": 4,
+      "canJudgeAi": 4,
+      "changedStrategy": 4,
+      "independentConfidence": 4,
+      "openComment": "",
+      "submittedAt": "2026-12-08T01:19:55.429Z"
+    },
+    "writeTokenHash": "9c47221398be93803ec84027f45acd46bf14f0d992597fd5fc1719a3d141f4d7"
+  },
+  {
+    "sessionId": "SES-mxe0gv1d-wqoi",
+    "student": {
+      "studentId": "S2026-532",
+      "grade": "高二",
+      "mathLevel": "中等",
+      "groupId": "ai_assisted",
+      "preTestScore": 82,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-12-08T01:19:00.384Z"
+    },
+    "taskId": "gaokao-2020-new1-q17",
+    "taskVersion": "2020-N1-17-v1",
+    "status": "in_progress",
+    "currentStage": 2,
+    "stage1Completed": true,
+    "startedAt": "2026-12-08T01:19:00.385Z",
+    "phaseDurationsSec": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "backtrackCount": 0,
+    "editCount": 4,
+    "work": {
+      "stage1Understanding": "在三个待选条件中选一个补全题干，判断三角形是否存在，存在则求c",
+      "stage1KnownConditions": "sinA = √3 sinB, C = π/6",
+      "stage1Goal": "判断是否存在并求c",
+      "stage1InitialPlan": "先利用正弦定理化角为边，再结合余弦定理求关系",
+      "stage2SelectedConditions": [],
+      "stage2StrategyRationale": "",
+      "stage3ReasoningProcess": "",
+      "stage4VerificationChecks": [],
+      "stage4ReflectionNotes": "",
+      "stage5FinalAnswer": "",
+      "stage5RevisionSummary": "",
+      "stage5DidModifyThinking": ""
+    },
+    "versions": [
+      {
+        "version": 1,
+        "snapshotId": "VER-mxe0gvb3-sd90",
+        "stageId": 1,
+        "trigger": "stage1_initial_submit",
+        "timestamp": "2026-12-08T01:19:00.735Z",
+        "selectedConditions": [],
+        "summaryText": "初始思路：先利用正弦定理化角为边，再结合余弦定理求关系",
+        "fullState": {
+          "stage1Understanding": "在三个待选条件中选一个补全题干，判断三角形是否存在，存在则求c",
+          "stage1KnownConditions": "sinA = √3 sinB, C = π/6",
+          "stage1Goal": "判断是否存在并求c",
+          "stage1InitialPlan": "先利用正弦定理化角为边，再结合余弦定理求关系",
+          "stage2SelectedConditions": [],
+          "stage2StrategyRationale": "",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      }
+    ],
+    "interactions": [],
+    "events": [
+      {
+        "eventId": "EV-mxe0gv1d-61qu",
+        "timestamp": "2026-12-08T01:19:00.385Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2020新高考 I 卷17题（AI辅助组）"
+      },
+      {
+        "eventId": "EV-mxe0gvb4-oibw",
+        "timestamp": "2026-12-08T01:19:00.735Z",
+        "stageId": 1,
+        "eventType": "save_snapshot",
+        "eventValue": "保存阶段一独立初始思路 (v1)"
+      },
+      {
+        "eventId": "EV-mxe0gvb4-pu5l",
+        "timestamp": "2026-12-08T01:19:00.735Z",
+        "stageId": 2,
+        "eventType": "stage_enter",
+        "eventValue": "进入阶段二：问题分析与策略选择"
+      }
+    ],
+    "writeTokenHash": "c8169c728b30a9f5525a39ec2d1ca02b4f34bd3fe2bb4c246b6f19ed9c84e5aa"
+  },
+  {
+    "sessionId": "SES-mxe0fkz4-ayoc",
+    "student": {
+      "studentId": "S2026-592",
+      "grade": "高二",
+      "mathLevel": "中等",
+      "groupId": "ai_assisted",
+      "preTestScore": 82,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-12-08T01:18:00.687Z"
+    },
+    "taskId": "gaokao-2020-new1-q17",
+    "taskVersion": "2020-N1-17-v1",
+    "status": "in_progress",
+    "currentStage": 1,
+    "stage1Completed": false,
+    "startedAt": "2026-12-08T01:18:00.688Z",
+    "phaseDurationsSec": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "backtrackCount": 0,
+    "editCount": 1,
+    "work": {
+      "stage1Understanding": "在三个待选条件中选一个补全题干，判断三角形是否存在，存在则求c",
+      "stage1KnownConditions": "",
+      "stage1Goal": "",
+      "stage1InitialPlan": "",
+      "stage2SelectedConditions": [],
+      "stage2StrategyRationale": "",
+      "stage3ReasoningProcess": "",
+      "stage4VerificationChecks": [],
+      "stage4ReflectionNotes": "",
+      "stage5FinalAnswer": "",
+      "stage5RevisionSummary": "",
+      "stage5DidModifyThinking": ""
+    },
+    "versions": [],
+    "interactions": [],
+    "events": [
+      {
+        "eventId": "EV-mxe0fkz4-8zyz",
+        "timestamp": "2026-12-08T01:18:00.688Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2020新高考 I 卷17题（AI辅助组）"
+      }
+    ],
+    "writeTokenHash": "aef7b1b91b99c0f54cdd7985ad3c16dc5fe03ef4c0bcfec484624ed84c39d9e1"
+  },
+  {
+    "sessionId": "SES-2026-101",
+    "student": {
+      "studentId": "S2026-001",
+      "grade": "高二",
+      "mathLevel": "中等",
+      "groupId": "ai_assisted",
+      "preTestScore": 78,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-11-18T09:00:00.000Z"
+    },
+    "taskId": "gaokao-2020-new1-q17",
+    "taskVersion": "2020-N1-17-v1",
+    "status": "completed",
+    "currentStage": 5,
+    "stage1Completed": true,
+    "startedAt": "2026-11-18T09:01:00.000Z",
+    "completedAt": "2026-11-18T09:16:30.000Z",
+    "phaseDurationsSec": {
+      "1": 155,
+      "2": 210,
+      "3": 320,
+      "4": 145,
+      "5": 100
+    },
+    "backtrackCount": 1,
+    "editCount": 6,
+    "work": {
+      "stage1Understanding": "已知角A和角B的正弦比以及角C=30度，需要从三个条件里选一个并判断三角形是否存在。",
+      "stage1KnownConditions": "sinA = √3 sinB，C = π/6，三个待选条件分别为 ac=√3, c sinA=3, c=√3 b。",
+      "stage1Goal": "判断三角形是否存在，存在则求c，不存在则说明理由。",
+      "stage1InitialPlan": "我准备选条件③ c=√3 b，因为可以直接看出边长比例，应该能很快算出c。",
+      "stage2SelectedConditions": [
+        "cond_1"
+      ],
+      "stage2StrategyRationale": "先用正弦定理得 a=√3 b，再由余弦定理推得 c=b，发现条件③ c=√3 b 与 c=b 矛盾（三角形不存在），于是改选条件① ac=√3 以求解存在的三角形。",
+      "stage3ReasoningProcess": "由正弦定理 $\\sin A = \\sqrt{3}\\sin B \\Rightarrow a = \\sqrt{3}b$。\n由余弦定理 $c^2 = a^2 + b^2 - 2ab\\cos C = 3b^2 + b^2 - 2(\\sqrt{3}b)b\\cdot\\frac{\\sqrt{3}}{2} = b^2$，因为 $b,c>0$，所以 $c=b$。\n从而 $B=C=\\frac{\\pi}{6}, A=\\frac{2\\pi}{3}$。\n选择条件① $ac=\\sqrt{3}$：代入 $a=\\sqrt{3}b, c=b$ 得 $\\sqrt{3}b^2 = \\sqrt{3} \\Rightarrow b=1$，故 $c=1, a=\\sqrt{3}$。",
+      "stage4VerificationChecks": [
+        "已检查由 $\\sin A=\\sqrt{3}\\sin B$ 与 $C=\\frac{\\pi}{6}$ 导出的三边比例或内角值",
+        "已验证所选补充条件是否与已知边角关系相容（无矛盾）",
+        "若三角形存在，已验证 $a,b,c>0$、满足两边之和大于第三边且 $A+B+C=\\pi$"
+      ],
+      "stage4ReflectionNotes": "核验三边为 a=√3, b=1, c=1，满足 1+1>√3，且内角和 120°+30°+30°=180°，完全相容。",
+      "stage5FinalAnswer": "选择条件① $ac=\\sqrt{3}$，此时三角形存在，且 $c=1$。\n证明与求解：由正弦定理得 $a=\\sqrt{3}b$；结合 $C=\\frac{\\pi}{6}$ 与余弦定理可得 $c^2=3b^2+b^2-3b^2=b^2$，因边长均为正数得 $c=b$，进而 $B=\\frac{\\pi}{6}, A=\\frac{2\\pi}{3}$。代入条件① $ac=\\sqrt{3}$ 得 $\\sqrt{3}b^2=\\sqrt{3}$，解得 $b=1$，故 $c=1$。经检验 $a=\\sqrt{3},b=1,c=1$ 满足三角形三边关系与内角和定理。",
+      "stage5RevisionSummary": "一开始直觉想选条件③，请求AI二级提示后先用余弦定理算出 c=b，才发现不能只看表面形式，必须检验条件相容性，因此返回阶段二改选了条件①。",
+      "stage5DidModifyThinking": "yes"
+    },
+    "versions": [
+      {
+        "version": 1,
+        "snapshotId": "v1-101",
+        "stageId": 1,
+        "trigger": "stage1_initial_submit",
+        "timestamp": "2026-11-18T09:03:35.000Z",
+        "selectedConditions": [],
+        "summaryText": "初始思路：我准备选条件③ c=√3 b，因为可以直接看出边长比例，应该能很快算出c。",
+        "fullState": {
+          "stage1Understanding": "已知角A和角B的正弦比以及角C=30度，需要从三个条件里选一个并判断三角形是否存在。",
+          "stage1KnownConditions": "sinA = √3 sinB，C = π/6，三个待选条件分别为 ac=√3, c sinA=3, c=√3 b。",
+          "stage1Goal": "判断三角形是否存在，存在则求c，不存在则说明理由。",
+          "stage1InitialPlan": "我准备选条件③ c=√3 b，因为可以直接看出边长比例，应该能很快算出c。",
+          "stage2SelectedConditions": [],
+          "stage2StrategyRationale": "",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 2,
+        "snapshotId": "v2-101",
+        "stageId": 2,
+        "trigger": "pre_ai_request",
+        "timestamp": "2026-11-18T09:05:10.000Z",
+        "selectedConditions": [
+          "cond_3"
+        ],
+        "summaryText": "阶段二求助前：选了条件③ c=√3 b，推出 a=√3 b 后不知道怎么和 c=√3 b 结合求数值。",
+        "fullState": {
+          "stage1Understanding": "已知角A和角B的正弦比以及角C=30度，需要从三个条件里选一个并判断三角形是否存在。",
+          "stage1KnownConditions": "sinA = √3 sinB，C = π/6，三个待选条件分别为 ac=√3, c sinA=3, c=√3 b。",
+          "stage1Goal": "判断三角形是否存在，存在则求c，不存在则说明理由。",
+          "stage1InitialPlan": "我准备选条件③ c=√3 b，因为可以直接看出边长比例，应该能很快算出c。",
+          "stage2SelectedConditions": [
+            "cond_3"
+          ],
+          "stage2StrategyRationale": "觉得条件③和 sinA=√3 sinB 形式最像，都是 √3 倍关系。",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 3,
+        "snapshotId": "v3-101",
+        "stageId": 5,
+        "trigger": "final_submission",
+        "timestamp": "2026-11-18T09:16:30.000Z",
+        "selectedConditions": [
+          "cond_1"
+        ],
+        "summaryText": "最终提交：改选条件① ac=√3，由正余弦定理推得 c=b 且 B=π/6, A=2π/3，解得 c=1 并验证三角形存在。",
+        "fullState": {
+          "stage1Understanding": "已知角A和角B的正弦比以及角C=30度，需要从三个条件里选一个并判断三角形是否存在。",
+          "stage1KnownConditions": "sinA = √3 sinB，C = π/6，三个待选条件分别为 ac=√3, c sinA=3, c=√3 b。",
+          "stage1Goal": "判断三角形是否存在，存在则求c，不存在则说明理由。",
+          "stage1InitialPlan": "我准备选条件③ c=√3 b，因为可以直接看出边长比例，应该能很快算出c。",
+          "stage2SelectedConditions": [
+            "cond_1"
+          ],
+          "stage2StrategyRationale": "先用正弦定理得 a=√3 b，再由余弦定理推得 c=b，发现条件③与 c=b 矛盾，于是改选条件①。",
+          "stage3ReasoningProcess": "由正弦定理得 a=√3 b，余弦定理得 c=b，代入 ac=√3 得 b=1, c=1。",
+          "stage4VerificationChecks": [
+            "已检查由 $\\sin A=\\sqrt{3}\\sin B$ 与 $C=\\frac{\\pi}{6}$ 导出的三边比例或内角值",
+            "已验证所选补充条件是否与已知边角关系相容（无矛盾）",
+            "若三角形存在，已验证 $a,b,c>0$、满足两边之和大于第三边且 $A+B+C=\\pi$"
+          ],
+          "stage4ReflectionNotes": "核验三边为 a=√3, b=1, c=1，满足三角形不等式与内角和。",
+          "stage5FinalAnswer": "选择条件① ac=√3，三角形存在，c=1。",
+          "stage5RevisionSummary": "发现不能只看形式相似，必须验证三边关系与条件相容性。",
+          "stage5DidModifyThinking": "yes"
+        }
+      }
+    ],
+    "interactions": [
+      {
+        "interactionId": "INT-101-1",
+        "timestamp": "2026-11-18T09:05:15.000Z",
+        "stageId": 2,
+        "hintLevel": 2,
+        "difficultyType": "choose_condition",
+        "difficultyLabel": "我不知道应该选择哪个条件或路径",
+        "studentQuestion": "我选了条件③，由正弦定理知道 a=√3 b，但不知道怎么继续算出c。",
+        "preSnapshotVersion": 2,
+        "aiRawResponse": "你已经用正弦定理把角的关系转化成了 $a=\\sqrt{3}b$，这是很关键的一步。接下来暂且不要急着代入补充条件，可以先结合已知角 $C=\\frac{\\pi}{6}$，思考能否用**余弦定理**单独推出第三边 $c$ 与 $b$ 之间的定量关系？推出来之后，再回头对比你选择的条件③，看看两者是否相容。",
+        "supportCategory": "知识提醒",
+        "modelVersion": "gemini-4-hydrogen",
+        "promptVersion": "AI-MathLab-Prompt-v1.0.0",
+        "studentJudgement": {
+          "action": "adopt_modified",
+          "actionLabel": "我准备修改AI的建议",
+          "verificationType": "条件验证",
+          "reason": "按提示算出 c=b 后，我不仅发现条件③矛盾，还决定返回阶段二改选条件①来求出具体边长。",
+          "recordedAt": "2026-11-18T09:07:20.000Z"
+        }
+      }
+    ],
+    "events": [
+      {
+        "eventId": "e101-1",
+        "timestamp": "2026-11-18T09:01:00.000Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2020新高考 I 卷17题"
+      },
+      {
+        "eventId": "e101-2",
+        "timestamp": "2026-11-18T09:03:35.000Z",
+        "stageId": 1,
+        "eventType": "save_snapshot",
+        "eventValue": "提交阶段一初始思路 (v1)"
+      },
+      {
+        "eventId": "e101-3",
+        "timestamp": "2026-11-18T09:04:10.000Z",
+        "stageId": 2,
+        "eventType": "select_condition",
+        "eventValue": "选择条件 cond_3"
+      },
+      {
+        "eventId": "e101-4",
+        "timestamp": "2026-11-18T09:05:10.000Z",
+        "stageId": 2,
+        "eventType": "request_ai_hint",
+        "eventValue": "申请 Level 2 提示（自动保存快照 v2）"
+      },
+      {
+        "eventId": "e101-5",
+        "timestamp": "2026-11-18T09:05:15.000Z",
+        "stageId": 2,
+        "eventType": "receive_ai_hint",
+        "eventValue": "AI返回知识提醒提示"
+      },
+      {
+        "eventId": "e101-6",
+        "timestamp": "2026-11-18T09:07:20.000Z",
+        "stageId": 2,
+        "eventType": "record_ai_judgement",
+        "eventValue": "修改后采纳（条件验证）"
+      },
+      {
+        "eventId": "e101-7",
+        "timestamp": "2026-11-18T09:08:05.000Z",
+        "stageId": 3,
+        "eventType": "stage_backtrack",
+        "eventValue": "从阶段三返回阶段二修改所选条件为 cond_1"
+      },
+      {
+        "eventId": "e101-8",
+        "timestamp": "2026-11-18T09:16:30.000Z",
+        "stageId": 5,
+        "eventType": "submit_final",
+        "eventValue": "关闭AI并提交最终解答 (v3)"
+      }
+    ],
+    "questionnaire": {
+      "aiHelpfulness": 4,
+      "canJudgeAi": 4,
+      "changedStrategy": 5,
+      "independentConfidence": 4,
+      "openComment": "AI没有直接告诉我答案，而是提醒我先用余弦定理检验相容性，帮我发现了条件③的矛盾。",
+      "submittedAt": "2026-11-18T09:17:40.000Z"
+    },
+    "rubricRating": {
+      "raterId": "Rater-A",
+      "blindModeUsed": true,
+      "ratedAt": "2026-11-18T11:20:00.000Z",
+      "dimensions": {
+        "understanding": 4,
+        "strategy": 4,
+        "reasoning": 4,
+        "verification": 4,
+        "expression": 3
+      },
+      "totalScore": 19,
+      "notes": "清晰完成了相容性识别与条件修正，验证完整。"
+    }
+  },
+  {
+    "sessionId": "SES-2026-102",
+    "student": {
+      "studentId": "S2026-004",
+      "grade": "高三",
+      "mathLevel": "良好",
+      "groupId": "ai_assisted",
+      "preTestScore": 86,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-11-18T10:00:00.000Z"
+    },
+    "taskId": "gaokao-2021-jia-sci-q18",
+    "taskVersion": "2021-JIA-18-v1",
+    "status": "completed",
+    "currentStage": 5,
+    "stage1Completed": true,
+    "startedAt": "2026-11-18T10:02:00.000Z",
+    "completedAt": "2026-11-18T10:21:00.000Z",
+    "phaseDurationsSec": {
+      "1": 180,
+      "2": 240,
+      "3": 420,
+      "4": 190,
+      "5": 110
+    },
+    "backtrackCount": 0,
+    "editCount": 5,
+    "work": {
+      "stage1Understanding": "正项数列三个命题选两个证第三个，需要严格证明不能只举特例。",
+      "stage1KnownConditions": "a_n > 0，S_n 为前n项和；命题① {a_n}等差，② {√S_n}等差，③ a_2=3a_1。",
+      "stage1Goal": "选两个命题作为前提，证明余下一个成立。",
+      "stage1InitialPlan": "准备选①和③证明②：已知等差且 a_2=3a_1，可得公差 d=2a_1，算出 S_n 看能否开根号。",
+      "stage2SelectedConditions": [
+        "prop_1",
+        "prop_3"
+      ],
+      "stage2StrategyRationale": "由①③可以直接写出通项与求和公式 $S_n = n^2 a_1$，开方后 $\\sqrt{S_n} = n\\sqrt{a_1}$，结构最清晰。",
+      "stage3ReasoningProcess": "选①③作为已知，证明②。\n设等差数列 $\\{a_n\\}$ 的公差为 $d$，由 $a_2=3a_1$ 得 $d = a_2 - a_1 = 2a_1$。\n因此 $a_n = a_1 + (n-1)\\cdot 2a_1 = (2n-1)a_1$。\n前 $n$ 项和 $S_n = \\frac{n(a_1 + (2n-1)a_1)}{2} = n^2 a_1$。\n因为数列各项均为正数，所以 $a_1 > 0, S_n > 0$，故 $\\sqrt{S_n} = n\\sqrt{a_1}$。\n对任意正整数 $n \\ge 1$，$\\sqrt{S_{n+1}} - \\sqrt{S_n} = (n+1)\\sqrt{a_1} - n\\sqrt{a_1} = \\sqrt{a_1}$（与 $n$ 无关的常数），因此 $\\{\\sqrt{S_n}\\}$ 是首项为 $\\sqrt{a_1}$、公差为 $\\sqrt{a_1}$ 的等差数列。",
+      "stage4VerificationChecks": [
+        "已明确写出哪两个命题为已知、哪一个为待证结论",
+        "已利用“数列各项均为正数”（$a_n>0, S_n>0$）保证开方和约分合法",
+        "证明等差数列时，已验证相邻项之差为与 $n$ 无关的常数（而非仅验前几项）"
+      ],
+      "stage4ReflectionNotes": "AI提醒检查 n=1 处是否适用，我复核了我的做法没有用到 S_n - S_{n-1}，而是直接对所有 n>=1 计算差值，同时补写了 a_1>0 的正数开方说明。",
+      "stage5FinalAnswer": "选择命题①③作为条件，证明命题②成立。由①③得公差 $d=2a_1$，从而 $S_n = n^2 a_1$。因数列各项为正，$a_1>0$，故 $\\sqrt{S_n}=n\\sqrt{a_1}$。对任意 $n\\in\\mathbb{N}^*$，$\\sqrt{S_{n+1}}-\\sqrt{S_n}=\\sqrt{a_1}$ 为常数，证毕。",
+      "stage5RevisionSummary": "主体思路保持一致，在阶段四根据验证审查补充了正数开方依据和相邻项差值为常数的定义表述。",
+      "stage5DidModifyThinking": "partial"
+    },
+    "versions": [
+      {
+        "version": 1,
+        "snapshotId": "v1-102",
+        "stageId": 1,
+        "trigger": "stage1_initial_submit",
+        "timestamp": "2026-11-18T10:05:00.000Z",
+        "selectedConditions": [],
+        "summaryText": "初始思路：选①③证②，算出公差 d=2a_1 后求 S_n 开方。",
+        "fullState": {
+          "stage1Understanding": "正项数列三个命题选两个证第三个，需要严格证明不能只举特例。",
+          "stage1KnownConditions": "a_n > 0，S_n 为前n项和；命题① {a_n}等差，② {√S_n}等差，③ a_2=3a_1。",
+          "stage1Goal": "选两个命题作为前提，证明余下一个成立。",
+          "stage1InitialPlan": "准备选①和③证明②：已知等差且 a_2=3a_1，可得公差 d=2a_1，算出 S_n 看能否开根号。",
+          "stage2SelectedConditions": [],
+          "stage2StrategyRationale": "",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 2,
+        "snapshotId": "v2-102",
+        "stageId": 4,
+        "trigger": "pre_ai_request",
+        "timestamp": "2026-11-18T10:15:30.000Z",
+        "selectedConditions": [
+          "prop_1",
+          "prop_3"
+        ],
+        "summaryText": "验证求助前：推出 √S_n = n√a_1，写“显然是等差数列”，未强调 a_1>0 与常数差定义。",
+        "fullState": {
+          "stage1Understanding": "正项数列三个命题选两个证第三个，需要严格证明不能只举特例。",
+          "stage1KnownConditions": "a_n > 0，S_n 为前n项和；命题① {a_n}等差，② {√S_n}等差，③ a_2=3a_1。",
+          "stage1Goal": "选两个命题作为前提，证明余下一个成立。",
+          "stage1InitialPlan": "准备选①和③证明②：已知等差且 a_2=3a_1，可得公差 d=2a_1，算出 S_n 看能否开根号。",
+          "stage2SelectedConditions": [
+            "prop_1",
+            "prop_3"
+          ],
+          "stage2StrategyRationale": "由①③可以直接写出 S_n = n^2 a_1。",
+          "stage3ReasoningProcess": "d=2a_1, S_n=n^2 a_1, √S_n = n√a_1，显然是等差数列。",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 3,
+        "snapshotId": "v3-102",
+        "stageId": 5,
+        "trigger": "final_submission",
+        "timestamp": "2026-11-18T10:21:00.000Z",
+        "selectedConditions": [
+          "prop_1",
+          "prop_3"
+        ],
+        "summaryText": "最终提交：补全 a_1>0 开方合法性及 √S_{n+1} - √S_n = √a_1 定义验证。",
+        "fullState": {
+          "stage1Understanding": "正项数列三个命题选两个证第三个，需要严格证明不能只举特例。",
+          "stage1KnownConditions": "a_n > 0，S_n 为前n项和；命题① {a_n}等差，② {√S_n}等差，③ a_2=3a_1。",
+          "stage1Goal": "选两个命题作为前提，证明余下一个成立。",
+          "stage1InitialPlan": "准备选①和③证明②：已知等差且 a_2=3a_1，可得公差 d=2a_1，算出 S_n 看能否开根号。",
+          "stage2SelectedConditions": [
+            "prop_1",
+            "prop_3"
+          ],
+          "stage2StrategyRationale": "由①③可以直接写出 S_n = n^2 a_1。",
+          "stage3ReasoningProcess": "补全了正数开方依据和差值为常数的证明。",
+          "stage4VerificationChecks": [
+            "已明确写出哪两个命题为已知、哪一个为待证结论",
+            "已利用“数列各项均为正数”（$a_n>0, S_n>0$）保证开方和约分合法",
+            "证明等差数列时，已验证相邻项之差为与 $n$ 无关的常数（而非仅验前几项）"
+          ],
+          "stage4ReflectionNotes": "逻辑闭环检查完毕。",
+          "stage5FinalAnswer": "选择①③证②，完整证毕。",
+          "stage5RevisionSummary": "补充了严谨性步骤。",
+          "stage5DidModifyThinking": "partial"
+        }
+      }
+    ],
+    "interactions": [
+      {
+        "interactionId": "INT-102-1",
+        "timestamp": "2026-11-18T10:15:35.000Z",
+        "stageId": 4,
+        "hintLevel": 1,
+        "difficultyType": "verify_conclusion",
+        "difficultyLabel": "我想检查自己的结论是否成立",
+        "studentQuestion": "我算出了 √S_n = n√a_1，这样直接说它是等差数列够不够严密？",
+        "preSnapshotVersion": 2,
+        "aiRawResponse": "请从两个逻辑细节自查：第一，你在对 $n^2 a_1$ 开平方得到 $n\\sqrt{a_1}$ 时，依据了题干中的哪一条前提来保证 $a_1 > 0$ 且不出现负号？第二，如果按等差数列的严格定义证明，写出 $\\sqrt{S_{n+1}} - \\sqrt{S_n}$ 是否比只写“显然是等差数列”更具说服力？",
+        "supportCategory": "结果验证",
+        "modelVersion": "gemini-4-hydrogen",
+        "promptVersion": "AI-MathLab-Prompt-v1.0.0",
+        "studentJudgement": {
+          "action": "reject_reasoned",
+          "actionLabel": "我认为AI的建议不合理",
+          "verificationType": "逻辑验证",
+          "reason": "关于 n>=2 检验我确认本题未用差分公式不需要额外分情况，但开方正数前提和相邻项做差两条检查很有价值，我选择性补写了这两处。",
+          "recordedAt": "2026-11-18T10:17:10.000Z"
+        }
+      }
+    ],
+    "events": [
+      {
+        "eventId": "e102-1",
+        "timestamp": "2026-11-18T10:02:00.000Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2021全国甲卷理18题"
+      },
+      {
+        "eventId": "e102-2",
+        "timestamp": "2026-11-18T10:05:00.000Z",
+        "stageId": 1,
+        "eventType": "save_snapshot",
+        "eventValue": "提交阶段一初始思路 (v1)"
+      },
+      {
+        "eventId": "e102-3",
+        "timestamp": "2026-11-18T10:06:12.000Z",
+        "stageId": 2,
+        "eventType": "select_condition",
+        "eventValue": "选择命题组合 prop_1, prop_3"
+      },
+      {
+        "eventId": "e102-4",
+        "timestamp": "2026-11-18T10:15:30.000Z",
+        "stageId": 4,
+        "eventType": "request_ai_hint",
+        "eventValue": "验证阶段申请 Level 1 提示 (v2)"
+      },
+      {
+        "eventId": "e102-5",
+        "timestamp": "2026-11-18T10:17:10.000Z",
+        "stageId": 4,
+        "eventType": "record_ai_judgement",
+        "eventValue": "审查并选择性采纳（逻辑验证）"
+      },
+      {
+        "eventId": "e102-6",
+        "timestamp": "2026-11-18T10:21:00.000Z",
+        "stageId": 5,
+        "eventType": "submit_final",
+        "eventValue": "提交最终解答 (v3)"
+      }
+    ],
+    "questionnaire": {
+      "aiHelpfulness": 4,
+      "canJudgeAi": 5,
+      "changedStrategy": 2,
+      "independentConfidence": 5,
+      "openComment": "验证阶段的提问帮我注意到了书面证明里的严谨性细节。",
+      "submittedAt": "2026-11-18T10:22:00.000Z"
+    },
+    "rubricRating": {
+      "raterId": "Rater-A",
+      "blindModeUsed": true,
+      "ratedAt": "2026-11-18T11:35:00.000Z",
+      "dimensions": {
+        "understanding": 4,
+        "strategy": 4,
+        "reasoning": 4,
+        "verification": 4,
+        "expression": 4
+      },
+      "totalScore": 20,
+      "notes": "证明无懈可击，逻辑审查意识强。"
+    }
+  },
+  {
+    "sessionId": "SES-2026-103",
+    "student": {
+      "studentId": "S2026-009",
+      "grade": "高二",
+      "mathLevel": "中等",
+      "groupId": "control_no_ai",
+      "preTestScore": 76,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-11-18T13:30:00.000Z"
+    },
+    "taskId": "gaokao-2021-new2-q14",
+    "taskVersion": "2021-N2-14-v1",
+    "status": "completed",
+    "currentStage": 5,
+    "stage1Completed": true,
+    "startedAt": "2026-11-18T13:32:00.000Z",
+    "completedAt": "2026-11-18T13:45:00.000Z",
+    "phaseDurationsSec": {
+      "1": 140,
+      "2": 200,
+      "3": 260,
+      "4": 110,
+      "5": 70
+    },
+    "backtrackCount": 1,
+    "editCount": 4,
+    "work": {
+      "stage1Understanding": "要自己构造一个满足三个条件的函数，包括乘积性质、正半轴导数大于0、导数是奇函数。",
+      "stage1KnownConditions": "① f(x1 x2)=f(x1)f(x2)，② x>0 时 f'(x)>0，③ f'(x) 为奇函数。",
+      "stage1Goal": "写出具体的 f(x) 并验证全部性质。",
+      "stage1InitialPlan": "看到 f(x1 x2)=f(x1)f(x2) 先想到幂函数，试试 f(x)=x^3 或 f(x)=x^2。",
+      "stage2SelectedConditions": [
+        "feat_1",
+        "feat_3"
+      ],
+      "stage2StrategyRationale": "先由性质①锁定幂函数 $x^n$，再看性质③导函数为奇函数：若 $f(x)=x^3$ 则 $f'(x)=3x^2$ 是偶函数不符合，因此改成 $f(x)=x^2$。",
+      "stage3ReasoningProcess": "尝试 $f(x) = x^2$：\n求导得 $f'(x) = 2x$。\n当 $x>0$ 时，$2x > 0$，满足性质②。\n$f'(-x) = -2x = -f'(x)$，是奇函数，满足性质③。",
+      "stage4VerificationChecks": [
+        "已明确给出所构造函数的解析式与定义域（需在 $\\mathbb{R}$ 上关于原点对称）",
+        "已求导并验证性质②：当 $x \\in (0, +\\infty)$ 时恒有 $f'(x) > 0$",
+        "已验证性质③：$f'(-x) = -f'(x)$ 且导函数定义域关于原点对称"
+      ],
+      "stage4ReflectionNotes": "检查了导数奇偶性和正半轴单调性，性质①心算应该成立。",
+      "stage5FinalAnswer": "构造 $f(x)=x^2$（$x\\in\\mathbb{R}$）。因为 $f'(x)=2x$ 在 $(0,+\\infty)$ 上大于0且是奇函数，所以满足要求。",
+      "stage5RevisionSummary": "一开始想到 $x^3$，求导发现是偶函数后改成 $x^2$。",
+      "stage5DidModifyThinking": "partial"
+    },
+    "versions": [
+      {
+        "version": 1,
+        "snapshotId": "v1-103",
+        "stageId": 1,
+        "trigger": "stage1_initial_submit",
+        "timestamp": "2026-11-18T13:34:20.000Z",
+        "selectedConditions": [],
+        "summaryText": "初始思路：想到幂函数，准备试 x^3 或 x^2。",
+        "fullState": {
+          "stage1Understanding": "要自己构造一个满足三个条件的函数，包括乘积性质、正半轴导数大于0、导数是奇函数。",
+          "stage1KnownConditions": "① f(x1 x2)=f(x1)f(x2)，② x>0 时 f'(x)>0，③ f'(x) 为奇函数。",
+          "stage1Goal": "写出具体的 f(x) 并验证全部性质。",
+          "stage1InitialPlan": "看到 f(x1 x2)=f(x1)f(x2) 先想到幂函数，试试 f(x)=x^3 或 f(x)=x^2。",
+          "stage2SelectedConditions": [],
+          "stage2StrategyRationale": "",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 2,
+        "snapshotId": "v2-103",
+        "stageId": 5,
+        "trigger": "final_submission",
+        "timestamp": "2026-11-18T13:45:00.000Z",
+        "selectedConditions": [
+          "feat_1",
+          "feat_3"
+        ],
+        "summaryText": "最终提交：构造 f(x)=x^2，验证了性质②③，但未写出性质①的完整代数验证。",
+        "fullState": {
+          "stage1Understanding": "要自己构造一个满足三个条件的函数，包括乘积性质、正半轴导数大于0、导数是奇函数。",
+          "stage1KnownConditions": "① f(x1 x2)=f(x1)f(x2)，② x>0 时 f'(x)>0，③ f'(x) 为奇函数。",
+          "stage1Goal": "写出具体的 f(x) 并验证全部性质。",
+          "stage1InitialPlan": "看到 f(x1 x2)=f(x1)f(x2) 先想到幂函数，试试 f(x)=x^3 或 f(x)=x^2。",
+          "stage2SelectedConditions": [
+            "feat_1",
+            "feat_3"
+          ],
+          "stage2StrategyRationale": "排除 x^3，改用 x^2。",
+          "stage3ReasoningProcess": "求导得 2x，满足性质②和③。",
+          "stage4VerificationChecks": [
+            "已明确给出所构造函数的解析式与定义域（需在 $\\mathbb{R}$ 上关于原点对称）",
+            "已求导并验证性质②：当 $x \\in (0, +\\infty)$ 时恒有 $f'(x) > 0$",
+            "已验证性质③：$f'(-x) = -f'(x)$ 且导函数定义域关于原点对称"
+          ],
+          "stage4ReflectionNotes": "性质①心算应该成立。",
+          "stage5FinalAnswer": "构造 f(x)=x^2，满足要求。",
+          "stage5RevisionSummary": "排除了 x^3 后定型为 x^2。",
+          "stage5DidModifyThinking": "partial"
+        }
+      }
+    ],
+    "interactions": [],
+    "events": [
+      {
+        "eventId": "e103-1",
+        "timestamp": "2026-11-18T13:32:00.000Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2021新高考 II 卷14题（对照组）"
+      },
+      {
+        "eventId": "e103-2",
+        "timestamp": "2026-11-18T13:34:20.000Z",
+        "stageId": 1,
+        "eventType": "save_snapshot",
+        "eventValue": "提交阶段一初始思路 (v1)"
+      },
+      {
+        "eventId": "e103-3",
+        "timestamp": "2026-11-18T13:39:10.000Z",
+        "stageId": 3,
+        "eventType": "stage_backtrack",
+        "eventValue": "从阶段三返回阶段二调整候选函数"
+      },
+      {
+        "eventId": "e103-4",
+        "timestamp": "2026-11-18T13:45:00.000Z",
+        "stageId": 5,
+        "eventType": "submit_final",
+        "eventValue": "提交最终解答 (v2)"
+      }
+    ],
+    "questionnaire": {
+      "aiHelpfulness": 0,
+      "canJudgeAi": 0,
+      "changedStrategy": 3,
+      "independentConfidence": 4,
+      "openComment": "分阶段清单提醒了我检查导数的奇偶性，但性质①忘记写详细步骤了。",
+      "submittedAt": "2026-11-18T13:46:15.000Z"
+    },
+    "rubricRating": {
+      "raterId": "Rater-A",
+      "blindModeUsed": true,
+      "ratedAt": "2026-11-18T15:05:00.000Z",
+      "dimensions": {
+        "understanding": 4,
+        "strategy": 3,
+        "reasoning": 3,
+        "verification": 2,
+        "expression": 3
+      },
+      "totalScore": 15,
+      "notes": "正确构造了 x^2 且排除了 x^3，但遗漏了性质①的显式验证。"
+    }
+  },
+  {
+    "sessionId": "SES-2026-104",
+    "student": {
+      "studentId": "S2026-012",
+      "grade": "高三",
+      "mathLevel": "基础",
+      "groupId": "control_no_ai",
+      "preTestScore": 68,
+      "consentAccepted": true,
+      "consentTimestamp": "2026-11-18T14:10:00.000Z"
+    },
+    "taskId": "gaokao-2021-new2-q22",
+    "taskVersion": "2021-N2-22-v1",
+    "status": "completed",
+    "currentStage": 5,
+    "stage1Completed": true,
+    "startedAt": "2026-11-18T14:12:00.000Z",
+    "completedAt": "2026-11-18T14:33:00.000Z",
+    "phaseDurationsSec": {
+      "1": 210,
+      "2": 260,
+      "3": 480,
+      "4": 180,
+      "5": 130
+    },
+    "backtrackCount": 0,
+    "editCount": 3,
+    "work": {
+      "stage1Understanding": "给定含参函数和导数，需要选一组参数条件证明整个实数轴上只有一个零点。",
+      "stage1KnownConditions": "f(x)=(x-1)e^x - ax^2 + b，f'(x)=x(e^x-2a)。",
+      "stage1Goal": "选择条件①或②，证明 f(x) 恰有一个零点。",
+      "stage1InitialPlan": "选条件①，先求导数零点 0 和 ln(2a)，再看单调区间和极值符号。",
+      "stage2SelectedConditions": [
+        "param_1"
+      ],
+      "stage2StrategyRationale": "条件①里 2a>1，所以 ln(2a)>0，三个单调区间依次为 (-∞,0)增、(0,ln2a)减、(ln2a,+∞)增。",
+      "stage3ReasoningProcess": "选条件①：因为 $\\frac{1}{2}<a\\le\\frac{e^2}{2}$，所以 $0 < \\ln(2a) \\le 2$。\n$f(0) = -1 + b > 2a - 1 > 0$。\n极大值大于0，极小值 $f(\\ln 2a)$ 应该也大于0，所以在 $(0,+\\infty)$ 没有零点；在 $(-\\infty,0)$ 上单调递增且当 $x\\to-\\infty$ 时函数趋于负无穷，因此有一个零点。",
+      "stage4VerificationChecks": [
+        "已根据所选参数范围正确比较 $0$ 与 $\\ln(2a)$ 的大小并划分三个单调区间"
+      ],
+      "stage4ReflectionNotes": "不确定极小值 f(ln 2a)>0 怎么严格证明，也没找到具体的负值取点。",
+      "stage5FinalAnswer": "选择条件①，划分三个单调区间后可知 $f(0)>0$，在 $(0,+\\infty)$ 最小值大于0，在 $(-\\infty,0)$ 上增且趋于 $-\\infty$，故仅有唯一零点。",
+      "stage5RevisionSummary": "大致框架完成了，但极小值符号和显式取点没有推出来。",
+      "stage5DidModifyThinking": "no"
+    },
+    "versions": [
+      {
+        "version": 1,
+        "snapshotId": "v1-104",
+        "stageId": 1,
+        "trigger": "stage1_initial_submit",
+        "timestamp": "2026-11-18T14:15:30.000Z",
+        "selectedConditions": [],
+        "summaryText": "初始思路：选条件①，求导数零点 0 和 ln(2a)，分析单调区间。",
+        "fullState": {
+          "stage1Understanding": "给定含参函数和导数，需要选一组参数条件证明整个实数轴上只有一个零点。",
+          "stage1KnownConditions": "f(x)=(x-1)e^x - ax^2 + b，f'(x)=x(e^x-2a)。",
+          "stage1Goal": "选择条件①或②，证明 f(x) 恰有一个零点。",
+          "stage1InitialPlan": "选条件①，先求导数零点 0 和 ln(2a)，再看单调区间和极值符号。",
+          "stage2SelectedConditions": [],
+          "stage2StrategyRationale": "",
+          "stage3ReasoningProcess": "",
+          "stage4VerificationChecks": [],
+          "stage4ReflectionNotes": "",
+          "stage5FinalAnswer": "",
+          "stage5RevisionSummary": "",
+          "stage5DidModifyThinking": ""
+        }
+      },
+      {
+        "version": 2,
+        "snapshotId": "v2-104",
+        "stageId": 5,
+        "trigger": "final_submission",
+        "timestamp": "2026-11-18T14:33:00.000Z",
+        "selectedConditions": [
+          "param_1"
+        ],
+        "summaryText": "最终提交：划分单调区间正确，但缺少极小值配方论证及显式取点。",
+        "fullState": {
+          "stage1Understanding": "给定含参函数和导数，需要选一组参数条件证明整个实数轴上只有一个零点。",
+          "stage1KnownConditions": "f(x)=(x-1)e^x - ax^2 + b，f'(x)=x(e^x-2a)。",
+          "stage1Goal": "选择条件①或②，证明 f(x) 恰有一个零点。",
+          "stage1InitialPlan": "选条件①，先求导数零点 0 和 ln(2a)，再看单调区间和极值符号。",
+          "stage2SelectedConditions": [
+            "param_1"
+          ],
+          "stage2StrategyRationale": "划分了三个单调区间。",
+          "stage3ReasoningProcess": "判断了 f(0)>0，但极小值和负无穷取点未严密证明。",
+          "stage4VerificationChecks": [
+            "已根据所选参数范围正确比较 $0$ 与 $\\ln(2a)$ 的大小并划分三个单调区间"
+          ],
+          "stage4ReflectionNotes": "不确定极小值怎么严格证明。",
+          "stage5FinalAnswer": "选择条件①，单调区间划分正确，但极小值与取点未展开。",
+          "stage5RevisionSummary": "未修改思路。",
+          "stage5DidModifyThinking": "no"
+        }
+      }
+    ],
+    "interactions": [],
+    "events": [
+      {
+        "eventId": "e104-1",
+        "timestamp": "2026-11-18T14:12:00.000Z",
+        "stageId": 1,
+        "eventType": "enter_task",
+        "eventValue": "进入题目 2021新高考 II 卷22(2)（对照组）"
+      },
+      {
+        "eventId": "e104-2",
+        "timestamp": "2026-11-18T14:15:30.000Z",
+        "stageId": 1,
+        "eventType": "save_snapshot",
+        "eventValue": "提交阶段一初始思路 (v1)"
+      },
+      {
+        "eventId": "e104-3",
+        "timestamp": "2026-11-18T14:33:00.000Z",
+        "stageId": 5,
+        "eventType": "submit_final",
+        "eventValue": "提交最终解答 (v2)"
+      }
+    ],
+    "questionnaire": {
+      "aiHelpfulness": 0,
+      "canJudgeAi": 0,
+      "changedStrategy": 1,
+      "independentConfidence": 2,
+      "openComment": "知道要算极小值和取点，但卡在怎么化简 f(ln 2a)。",
+      "submittedAt": "2026-11-18T14:34:00.000Z"
+    }
+  }
+]

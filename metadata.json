@@ -1,0 +1,8 @@
+{
+  "name": "Remix AI-MathLab 数学问题解决实验平台",
+  "description": "面向结构不良与开放性高考数学问题的AI辅助解决与过程数据采集实验平台，支持五阶段非单向解题、四级渐进式受控AI提示、版本快照追踪、人工盲评与MAXQDA/CSV研究数据导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
